@@ -8,7 +8,7 @@ setup(
 
     url="https://github.com/cyberjunky/py3cw-aio",
 
-    author="Ron Klinkien",
+    author="cyberjunky",
     author_email="ron@cyberjunky.nl",
 
     license="MIT",
